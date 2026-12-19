@@ -1,6 +1,8 @@
 ---
 name: error-handling
 description: Use when writing or reviewing Python that raises, catches, propagates or defines an exception, or cleans up after a failure.
+metadata:
+  always-on: true
 ---
 
 # Python error handling
