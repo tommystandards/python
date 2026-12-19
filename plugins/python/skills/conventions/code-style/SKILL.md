@@ -1,6 +1,8 @@
 ---
 name: code-style
 description: "Use when writing, editing or reviewing any Python code: syntax, idioms, type annotations, formatting, or noqa and type: ignore suppressions."
+metadata:
+  always-on: true
 ---
 
 # Python code style
