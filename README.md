@@ -52,7 +52,7 @@ in `tommystandards/marketplace`.
 
 Use the convention skill for the subject at hand, such as `python:imports`. For a PR or working change, use [the shared `dev:review` skill](https://github.com/tommystandards/dev) to review the whole change against its adopted standards. Teams that select individual convention files for checked-in project instructions can pin each skill's `SKILL.md` path instead.
 
-When upgrading from the old per-repository marketplace (`python@tjentic-python`), run `repo-standards apply .` to replace it with `python@tommystandards`, then reinstall from `tommystandards/marketplace`.
+A setup that still names the old per-repository marketplace (`python@tjentic-python`) or the former `tjentic` marketplace (`python@tjentic`) moves as [the marketplace says](https://github.com/tommystandards/marketplace#move-from-the-tjentic-name).
 
 The marketplace pins the commit each client installs, and a merge to `main` here moves that pin. Give the plugin a version and a Git tag when making a release. The Python distribution uses a fixed development version for building the terminal tools.
 
