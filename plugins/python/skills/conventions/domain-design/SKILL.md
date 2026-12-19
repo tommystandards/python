@@ -1,16 +1,20 @@
 ---
 name: domain-design
 description: Use when writing, changing or reviewing any Python class, dataclass, function or method, including small helpers, or deciding how to model a record, value, invariant or shared behaviour, or which type owns a rule.
+metadata:
+  always-on: true
 ---
 
 # Python domain design
 
 Owns how records, values, invariants and shared behaviour are modelled.
 
-[enums](../enums/SKILL.md) owns closed choices. Entities, aggregates, layers and persistence mapping have no recorded convention.
+[enums](../enums/SKILL.md) owns closed choices. Aggregates, layers and persistence mapping have no recorded convention.
 
 - Make data with named fields that crosses a function boundary a class, normally a `@dataclass`; use a `dict` for genuinely keyed data.
 - Make a value `@dataclass(frozen=True, slots=True)`, and a record mutable only when it has identity and changes over time.
+- Model each thing the product is about as one type. The stages of its life, such as draft, open and closed, are its state, never separate types.
+- Give it that type even when another system stores it, such as an issue on GitHub, so the domain can read it back and not only create it.
 - Check an invariant once, where the value is built (`__post_init__` or a named `classmethod` constructor), and rely on the type after that. Recheck changeable filesystem, process or network facts when the operation needs them.
 - Type behaviour shared by unrelated types as a `typing.Protocol`. Use inheritance for a genuine is-a relationship that shares implementation, and `abc.ABC` only where runtime enforcement is needed.
 - Put behaviour that depends on an owned type's data or invariants on that type. Use a module-level function, `operation(value)`, for a stateless operation on standard-library or third-party objects or one with no natural owner; [modules and exports](../modules-and-exports/SKILL.md) owns module names.
