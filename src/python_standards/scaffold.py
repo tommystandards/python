@@ -159,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
         action="append",
         default=[],
         metavar="PLUGIN",
-        help="also enable this tjentic plugin by name, such as learning",
+        help="also enable this tommystandards plugin by name, such as learning",
     )
     args = parser.parse_args(argv)
     try:

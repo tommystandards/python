@@ -9,13 +9,13 @@ PLUGINS = """\
 name = "tjentic"
 display-name = "TJentic"
 owner = "TJentic"
-description = "A small stand-in for the tjentic marketplace's list."
+description = "A small stand-in for the tommystandards marketplace's list."
 
 [plugins.learning]
-repository = "learning-standards"
+repository = "learning"
 
 [plugins.python]
-repository = "python-standards"
+repository = "python"
 match = ["pyproject.toml", "*.py", "*.pyi"]
 """
 
