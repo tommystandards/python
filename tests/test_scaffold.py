@@ -52,18 +52,18 @@ def test_scaffold_generates_installable_project(tmp_path: Path) -> None:
         "CLAUDE.md",
     }
     metadata = tomllib.loads((project / "pyproject.toml").read_text(encoding="utf-8"))
-    plugin = "python@tjentic"
+    plugin = "python@tommystandards"
     claude = json.loads((project / ".claude/settings.json").read_text(encoding="utf-8"))
     assert claude["enabledPlugins"] == {plugin: True}
     assert claude["extraKnownMarketplaces"] == {
-        "tjentic": {
+        "tommystandards": {
             "source": {"source": "github", "repo": "tommystandards/marketplace"}
         }
     }
     codex = tomllib.loads((project / ".codex/config.toml").read_text(encoding="utf-8"))
     assert codex["plugins"] == {plugin: {"enabled": True}}
     assert codex["marketplaces"] == {
-        "tjentic": {
+        "tommystandards": {
             "source_type": "git",
             "source": "https://github.com/tommystandards/marketplace.git",
         }
@@ -114,8 +114,8 @@ def test_scaffold_select_adds_a_plugin_by_name_to_files_and_ci(tmp_path: Path) -
     project = tmp_path / "teacher"
     claude = json.loads((project / ".claude/settings.json").read_text(encoding="utf-8"))
     assert claude["enabledPlugins"] == {
-        "python@tjentic": True,
-        "learning@tjentic": True,
+        "python@tommystandards": True,
+        "learning@tommystandards": True,
     }
     workflow = (project / ".github/workflows/repository-standards.yml").read_text(
         encoding="utf-8"

@@ -6,16 +6,16 @@ import pytest
 MARKETPLACE_URL = "https://github.com/tommystandards/marketplace.git"
 
 PLUGINS = """\
-name = "tjentic"
-display-name = "TJentic"
-owner = "TJentic"
-description = "A small stand-in for the tjentic marketplace's list."
+name = "tommystandards"
+display-name = "tommystandards"
+owner = "tommystandards"
+description = "A small stand-in for the tommystandards marketplace's list."
 
 [plugins.learning]
-repository = "learning-standards"
+repository = "learning"
 
 [plugins.python]
-repository = "python-standards"
+repository = "python"
 match = ["pyproject.toml", "*.py", "*.pyi"]
 """
 
