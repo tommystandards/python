@@ -3,7 +3,7 @@ name: testing
 description: "Use when writing, changing or reviewing Python tests: test_*.py files, pytest fixtures, conftest.py, test layout or the pytest configuration."
 metadata:
   covers-files: ["**/test_*.py", "**/*_test.py", "**/conftest.py", "**/tests/**/*.py", "**/pytest.ini"]
-  covers-text: {"**/pyproject.toml": ["[tool.pytest"]}
+  covers-text: {"**/pyproject.toml": ["[tool.pytest", "filterwarnings", "addopts", "testpaths"]}
   loads-on: {write: tests/test_export.py}
   not-on: {write: src/export.py}
 ---

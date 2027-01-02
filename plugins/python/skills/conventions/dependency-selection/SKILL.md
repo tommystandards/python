@@ -4,6 +4,7 @@ description: Use when choosing whether to add a library and which one, adding a 
 metadata:
   covers-files: ["**/pyproject.toml"]
   covers-new-files: ["**/*.py"]
+  covers-text: {"**/*.py": ["retry", "retries", "urllib", "http.client", "re.compile("]}
   covers-commands: ["uv add", "uv pip install", "pip install", "poetry add"]
   loads-on: {run: uv add httpx}
   not-on: {run: uv run pytest}

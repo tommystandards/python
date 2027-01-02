@@ -2,7 +2,8 @@
 name: code-style
 description: "Use when writing, editing or reviewing any Python code: syntax, idioms, type annotations, formatting, or noqa and type: ignore suppressions."
 metadata:
-  covers-files: ["**/*.py", "**/*.pyi"]
+  covers-files: ["**/*.py", "**/*.pyi", "**/*.ipynb"]
+  covers-text: {"**/*": ["#!/usr/bin/env python", "#!/usr/bin/python", "#!/usr/bin/env -S uv run"]}
   loads-on: {write: src/export.py}
   not-on: {write: src/export.rs}
 ---
