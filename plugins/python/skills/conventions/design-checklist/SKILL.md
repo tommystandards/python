@@ -1,6 +1,10 @@
 ---
 name: design-checklist
 description: Use when writing or reviewing the design of a Python change, to check that it decides distributions, modules, types, protocols, exceptions, dependencies and tests before any code.
+metadata:
+  covers-files: ["designs/**/*.md"]
+  loads-on: {write: designs/export.md}
+  not-on: {write: docs/export/README.md}
 ---
 
 # Python design checklist

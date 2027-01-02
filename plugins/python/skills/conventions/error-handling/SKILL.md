@@ -2,7 +2,10 @@
 name: error-handling
 description: Use when writing or reviewing Python that raises, catches, propagates or defines an exception, or cleans up after a failure.
 metadata:
-  always-on: true
+  covers-files: ["**/*.py", "**/*.pyi", "**/*.ipynb"]
+  covers-text: {"**/*": ["#!/usr/bin/env python", "#!/usr/bin/python", "#!/usr/bin/env -S uv run"]}
+  loads-on: {write: src/export.py}
+  not-on: {write: src/export.rs}
 ---
 
 # Python error handling

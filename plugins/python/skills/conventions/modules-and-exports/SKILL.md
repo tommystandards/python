@@ -1,6 +1,12 @@
 ---
 name: modules-and-exports
 description: Use when deciding how Python code divides into modules and packages, creating, splitting, moving, renaming or reviewing one, editing its module-level code or __init__.py, or choosing what it exposes.
+metadata:
+  covers-files: ["**/__init__.py", "**/__init__.pyi"]
+  covers-new-files: ["**/*.py"]
+  covers-text: {"**/*.py": ["os.environ", "os.getenv", "global "], "**/*.pyi": ["os.environ", "os.getenv", "global "]}
+  loads-on: {create: src/export.py}
+  not-on: {write: src/export.py}
 ---
 
 # Python modules and exports

@@ -1,6 +1,12 @@
 ---
 name: toolchain
 description: Use when editing or reviewing pyproject.toml metadata or dependencies, choosing Python versions, or configuring Ruff, mypy, pytest, uv or Python CI.
+metadata:
+  covers-files: ["**/pyproject.toml", "**/ruff.toml", "**/.ruff.toml", "**/mypy.ini", "**/uv.toml", "**/.python-version"]
+  covers-text: {".github/**/*.yml": ["uv ", "pip ", "setup-python"], ".github/**/*.yaml": ["uv ", "pip ", "setup-python"]}
+  covers-commands: ["uv add", "pip install", "uv pip"]
+  loads-on: {write: pyproject.toml}
+  not-on: {write: src/export.py}
 ---
 
 # Python toolchain

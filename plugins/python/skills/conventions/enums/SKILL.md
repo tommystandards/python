@@ -1,6 +1,10 @@
 ---
 name: enums
 description: Use when defining, handling or reviewing a closed set of choices, a Python Enum or a Literal, or the data each member carries.
+metadata:
+  covers-text: {"**/*.py": ["Enum", "Literal[", "from enum", "assert_never", "case "], "**/*.pyi": ["Enum", "Literal[", "from enum", "assert_never", "case "]}
+  loads-on: {write: src/export.py, text: "class Format(StrEnum):"}
+  not-on: {write: src/export.py}
 ---
 
 # Python enums

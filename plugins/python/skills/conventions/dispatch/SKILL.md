@@ -1,6 +1,10 @@
 ---
 name: dispatch
 description: Use when writing, changing or reviewing Python that picks behaviour by a key, enum member or type, such as an if/elif or match chain, a dict of handlers or a registry.
+metadata:
+  covers-text: {"**/*.py": ["elif ", "match ", "case ", "isinstance(", "registry", "REGISTRY", "singledispatch", "Mapping[", "Callable["], "**/*.pyi": ["elif ", "match ", "case ", "isinstance(", "registry", "REGISTRY", "singledispatch", "Mapping[", "Callable["]}
+  loads-on: {write: src/export.py, text: "elif kind == \"csv\":"}
+  not-on: {write: src/export.py}
 ---
 
 # Python dispatch
