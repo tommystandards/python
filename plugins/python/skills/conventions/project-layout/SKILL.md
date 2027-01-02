@@ -1,6 +1,11 @@
 ---
 name: project-layout
 description: Use when creating, changing or reviewing a Python project's folders, src layout, distributions, uv workspace members, executable entry points such as __main__.py, or standalone scripts.
+metadata:
+  covers-files: ["**/pyproject.toml", "**/__main__.py"]
+  covers-new-files: ["**/*.py"]
+  loads-on: {write: pyproject.toml}
+  not-on: {write: src/export.py}
 ---
 
 # Python project layout

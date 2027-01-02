@@ -1,6 +1,10 @@
 ---
 name: naming
 description: Use when naming, renaming or reviewing the name of any Python module, class, function, method, variable or constant, including while writing new code.
+metadata:
+  covers-files: ["**/*.py", "**/*.pyi"]
+  loads-on: {write: src/export.py}
+  not-on: {write: src/export.rs}
 ---
 
 # Python naming

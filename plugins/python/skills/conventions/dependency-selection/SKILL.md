@@ -1,6 +1,12 @@
 ---
 name: dependency-selection
 description: Use when choosing whether to add a library and which one, adding a package or consuming external code, or before writing or while reviewing general-purpose Python, such as parsing, retries or HTTP calls.
+metadata:
+  covers-files: ["**/pyproject.toml"]
+  covers-new-files: ["**/*.py"]
+  covers-commands: ["uv add", "uv pip install", "pip install", "poetry add"]
+  loads-on: {run: uv add httpx}
+  not-on: {run: uv run pytest}
 ---
 
 # Python dependency selection

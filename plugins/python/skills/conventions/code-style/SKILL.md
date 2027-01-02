@@ -2,7 +2,9 @@
 name: code-style
 description: "Use when writing, editing or reviewing any Python code: syntax, idioms, type annotations, formatting, or noqa and type: ignore suppressions."
 metadata:
-  always-on: true
+  covers-files: ["**/*.py", "**/*.pyi"]
+  loads-on: {write: src/export.py}
+  not-on: {write: src/export.rs}
 ---
 
 # Python code style

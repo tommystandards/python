@@ -1,6 +1,10 @@
 ---
 name: imports
 description: Use when adding, changing or reviewing a Python import, an __init__.py re-export or __all__, or a public API that callers import.
+metadata:
+  covers-text: {"**/*.py": ["import ", "__all__"]}
+  loads-on: {write: src/export.py, text: import csv}
+  not-on: {write: src/export.py}
 ---
 
 # Python imports

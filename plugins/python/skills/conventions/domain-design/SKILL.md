@@ -1,6 +1,10 @@
 ---
 name: domain-design
 description: Use when writing, changing or reviewing any Python class, dataclass, function or method, including small helpers, or deciding how to model a record, value, invariant or shared behaviour, or which type owns a rule.
+metadata:
+  covers-files: ["**/*.py", "**/*.pyi"]
+  loads-on: {write: src/export.py}
+  not-on: {write: src/export.rs}
 ---
 
 # Python domain design
